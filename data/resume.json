@@ -1,0 +1,93 @@
+{
+    "basics": {
+      "name": "Aaryaman Singh",
+      "title": "Full Stack Developer (MERN)",
+      "summary": "Results-oriented Full Stack (MERN) Developer with experience in building responsive front-end interfaces and scalable back-end APIs using React.js, Next.js, Node.js, Express.js, and MongoDB. Focused on delivering smooth user experiences and writing clean, maintainable code.",
+      "location": "Ambala City, Haryana",
+      "email": "aaryamansingh49@gmail.com",
+      "phone": "+91 8569867939"
+    
+    },
+    "experience":[],
+    "achievements": [],
+    "projects":[
+      {
+        "title": "Personal Portfolio",
+        "stack": ["Next.js", "React", "React", "Tailwind CSS", "Framer Motion"],
+        "bullets":[
+          "Showcasing Skills and Expertise: Developed a modern personal portfolio website to showcase technical skills, academic achievements, and featured projects with a responsive and visually engaging interface.",
+          "Technologies and Tools: Implemented using Next.js, React, Tailwind CSS, and Framer Motion, focusing on performance optimization, responsive design, and smooth UI animations."
+        ],
+        "links":[]
+      },
+      {
+        "title": "Food Delivery Website",
+        "stack": ["React", "CSS", "MongoDB", "REST API"],
+        "bullets":[
+          "Full-Stack Development: Developed a website with seamless front-end and back-end integration using React, CSS, and MongoDB, ensuring optimal performance across all devices.",
+          "Technologies and Tools: Utilized React for dynamic UI, CSS for responsive design, MongoDB for efficient data management, and REST API for smooth client-server communication."
+        ],
+        "links":[]
+      },
+      {
+        "title": "Gym Website",
+        "stack":["React.js", "CSS", "Node.js", "Express.js", "MongoDB", "Rest API"],
+        "bullets":[
+          "Pro Ultimate Gym Website: Built a full-stack bodybuilding website using React, Node.js, and MongoDB. Integrated chatbot for user interaction, implemented authentication, responsive UI, and membership purchase. Designed with modular structure and planned dashboard and workout plan features."
+        ],
+        "links":["https://proultimategyms-by-aaryaman.netlify.app/"]
+      }
+    ],
+    "skills":[
+      {
+        "category": "Languages",
+        "items":["HTML", "CSS", "JavaScript", "C", "C++", "Java", "Python", "PHP"]
+      },
+      {
+        "category": "Frameworks / Libraries",
+        "items":["React.js", "Next.js", "Redux Toolkit", "Node.js", "Express.js", "Tailwind CSS"]
+      },
+      {
+        "category": "Database Management",
+        "items": ["MongoDB", "MySQL"]
+      },
+      {
+        "category": "Tools",
+        "items": ["Git", "GitHub", "Firebase", "EmailJS"]
+      },
+      {
+        "category": "Technologies / Concepts",
+        "items":["REST API", "JWT Authentication", "Global State Management", "Redis"]
+      }
+    ],
+    "education":[
+      {
+        "institution": "Chandigarh University",
+        "degree": "Master of Computer Applications",
+        "location": "Mohali, Punjab",
+        "dates": "2024 – 2026"
+      },
+      {
+        "institution": "Chandigarh University",
+        "degree": "Bachelor of Computer Applications",
+        "location": "Mohali, Punjab",
+        "dates": "2021 – 2024"
+      }
+    ],
+    "certifications":[
+      "React.js Certification from Infosys Springboard.",
+      "Introduction To Industry 4.0 And Industrial Internet Of Things - Swayam ( IIT Kharagpur )",
+      "Figma: Teams, Stakeholders, and Design Reviews - LinkedIn Learning"
+    ],
+    "awards": [],
+    "extra":[
+      {
+        "category": "Hobbies & Interests",
+        "items": ["Bike Riding", "Cricket"]
+      },
+      {
+        "category": "Languages",
+        "items": ["English", "Hindi", "Punjabi"]
+      }
+    ]
+  }
