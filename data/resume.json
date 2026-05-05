@@ -13,7 +13,7 @@
     "projects":[
       {
         "title": "Personal Portfolio",
-        "stack": ["Next.js", "React", "React", "Tailwind CSS", "Framer Motion"],
+        "stack": ["Next.js", "React", "Tailwind CSS", "Framer Motion"],
         "bullets":[
           "Showcasing Skills and Expertise: Developed a modern personal portfolio website to showcase technical skills, academic achievements, and featured projects with a responsive and visually engaging interface.",
           "Technologies and Tools: Implemented using Next.js, React, Tailwind CSS, and Framer Motion, focusing on performance optimization, responsive design, and smooth UI animations."
@@ -30,14 +30,27 @@
         "links":[]
       },
       {
-        "title": "Gym Website",
+        "title": "Gym Management System",
         "stack":["React.js", "CSS", "Node.js", "Express.js", "MongoDB", "Rest API"],
         "bullets":[
           "Pro Ultimate Gym Website: Built a full-stack bodybuilding website using React, Node.js, and MongoDB. Integrated chatbot for user interaction, implemented authentication, responsive UI, and membership purchase. Designed with modular structure and planned dashboard and workout plan features."
         ],
         "links":["https://proultimategyms-by-aaryaman.netlify.app/"]
+      },
+
+      
+      {
+        "title": "Workshiit – Student Resource Platform",
+        "stack":["React.js", "CSS", "Node.js", "Express.js", "MongoDB Atlas", "Rest API", "Firebase", "Redis", "EmailJS"],
+        "bullets":[
+          "Built a student resource platform with worksheets, PYQs, and project ideas, featuring",
+           "multiple variants, clean UI, and structured content for better learning."
+        ],
+        "links":["https://workshiit.netlify.app/"]
       }
     ],
+
+
     "skills":[
       {
         "category": "Languages",
@@ -49,7 +62,7 @@
       },
       {
         "category": "Database Management",
-        "items": ["MongoDB", "MySQL"]
+        "items": ["MongoDB", "MySQL", "PostgreSQL"]
       },
       {
         "category": "Tools",
