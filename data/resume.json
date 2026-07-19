@@ -2,39 +2,74 @@
     "basics": {
       "name": "Aaryaman Singh",
       "title": "Full Stack Developer (MERN)",
-      "summary": "Results-oriented Full Stack (MERN) Developer with experience in building responsive front-end interfaces and scalable back-end APIs using React.js, Next.js, Node.js, Express.js, and MongoDB. Focused on delivering smooth user experiences and writing clean, maintainable code.",
+      "summary": "Full Stack (MERN) Developer with expertise in building modern web applications using React.js, Node.js, Express.js, MongoDB, and PostgreSQL. Proficient in frontend development, backend architecture, REST API integration, and database management. Strong problem-solving abilities with a focus on performance optimization, scalability, and delivering robust software solutions.",
       "location": "Ambala City, Haryana",
       "email": "aaryamansingh49@gmail.com",
       "phone": "+91 8569867939"
     
     },
-    "experience":[],
+    "experience":[
+       {
+  "company": "Helios Tech Labs",
+  "position": "Software Developer Intern",
+  "location": "Mohali",
+  "dates": "June 2026 – Present",
+  "bullets": [
+    "Developing and maintaining full-stack web applications using React.js, Node.js, Express.js, MongoDB, and REST APIs.",
+    "Building responsive and reusable user interfaces with React.js while ensuring cross-browser compatibility and performance optimization.",
+    "Designing, developing, and integrating RESTful APIs for seamless communication between frontend and backend systems.",
+    "Implementing authentication, CRUD operations, database management, and backend business logic using Node.js and Express.js.",
+    "Optimizing application performance, debugging issues, and improving code quality by following clean coding practices.",
+    "Collaborating with cross-functional teams using Git/GitHub, participating in code reviews, testing, feature development, and bug fixing throughout the software development lifecycle."
+  ]
+},
+     {
+  "company": "WebCrowd Solutions",
+  "position": "MERN Stack Intern",
+  "location": "New Delhi",
+  "dates": "March 2023 – July 2023",
+  "bullets": [
+    "Developed responsive and interactive web applications using React.js, JavaScript, HTML, and CSS.",
+    "Created reusable React components and integrated REST APIs for dynamic data rendering and seamless user experience.",
+    "Assisted in backend development by implementing CRUD operations and database integration using Node.js, Express.js, and MongoDB.",
+    "Identified, debugged, and resolved frontend and backend issues to improve application performance and reliability.",
+    "Worked with Git/GitHub for version control and collaborated with team members following Agile development practices.",
+    "Participated in testing, code reviews, and feature implementation while maintaining clean, scalable, and maintainable code."
+  ]
+}
+    ],
     "achievements": [],
     "projects":[
       {
-        "title": "Personal Portfolio",
-        "stack": ["Next.js", "React", "Tailwind CSS", "Framer Motion"],
-        "bullets":[
-          "Showcasing Skills and Expertise: Developed a modern personal portfolio website to showcase technical skills, academic achievements, and featured projects with a responsive and visually engaging interface.",
-          "Technologies and Tools: Implemented using Next.js, React, Tailwind CSS, and Framer Motion, focusing on performance optimization, responsive design, and smooth UI animations."
-        ],
-        "links":[]
-      },
-      {
-        "title": "Food Delivery Website",
-        "stack": ["React", "CSS", "MongoDB", "REST API"],
-        "bullets":[
-          "Full-Stack Development: Developed a website with seamless front-end and back-end integration using React, CSS, and MongoDB, ensuring optimal performance across all devices.",
-          "Technologies and Tools: Utilized React for dynamic UI, CSS for responsive design, MongoDB for efficient data management, and REST API for smooth client-server communication."
-        ],
-        "links":[]
-      },
+  "title": "Inventory Management System",
+  "stack": [
+    "React.js",
+    "Node.js",
+    "Express.js",
+    "PostgreSQL",
+    "REST API",
+    "JWT Authentication",
+    "Caching with Redis",
+    "Rate Limiting"
+  ],
+  "bullets": [
+    "Developed a full-stack Inventory Management System to manage products, categories, stock levels, suppliers, and purchase records through a centralized dashboard.",
+    "Implemented secure user authentication and role-based access using JWT, enabling authorized inventory operations and protected API access.",
+    "Built RESTful APIs and CRUD functionality for inventory, product, and supplier management with efficient PostgreSQL database integration.",
+    "Designed a responsive and user-friendly interface using React.js, allowing users to monitor stock availability, update inventory, and manage records efficiently."
+  ],
+  "links": ["https://inventory-mangement-asrenterprise.netlify.app/"]
+},
+     
       {
         "title": "Gym Management System",
         "stack":["React.js", "CSS", "Node.js", "Express.js", "MongoDB", "Rest API"],
-        "bullets":[
-          "Pro Ultimate Gym Website: Built a full-stack bodybuilding website using React, Node.js, and MongoDB. Integrated chatbot for user interaction, implemented authentication, responsive UI, and membership purchase. Designed with modular structure and planned dashboard and workout plan features."
-        ],
+       "bullets": [
+  "Developed a full-stack Gym Management System using React.js, Node.js, Express.js, and MongoDB to streamline membership and gym operations.",
+  "Implemented secure user authentication, membership registration, and dashboard features with responsive UI for an enhanced user experience.",
+  "Built RESTful APIs and CRUD functionality to manage members, trainers, memberships, and workout plans using MongoDB.",
+  "Integrated chatbot support, optimized application performance, and followed a modular architecture to ensure scalability and maintainability."
+],
         "links":["https://proultimategyms-by-aaryaman.netlify.app/"]
       },
 
@@ -54,19 +89,23 @@
     "skills":[
       {
         "category": "Languages",
-        "items":["HTML", "CSS", "JavaScript", "C", "C++", "Java", "Python", "PHP"]
+        "items":["HTML", "CSS", "JavaScript","C++"]
       },
       {
         "category": "Frameworks / Libraries",
-        "items":["React.js", "Next.js", "Redux Toolkit", "Node.js", "Express.js", "Tailwind CSS"]
+        "items":["React.js", "Redux Toolkit", "Node.js", "Express.js", "Tailwind CSS"]
       },
       {
         "category": "Database Management",
         "items": ["MongoDB", "MySQL", "PostgreSQL"]
       },
       {
+        "category": "Cloud",
+        "items": ["AWS (EC2, RDS, Elastic Load Balancer, Auto Scaling)", "MySQL", "PostgreSQL"]
+      },
+      {
         "category": "Tools",
-        "items": ["Git", "GitHub", "Firebase", "EmailJS"]
+        "items": ["Git", "GitHub", "Docker", "Firebase", "EmailJS", "Postman"]
       },
       {
         "category": "Technologies / Concepts",
@@ -89,8 +128,8 @@
     ],
     "certifications":[
       "React.js Certification from Infosys Springboard.",
-      "Introduction To Industry 4.0 And Industrial Internet Of Things - Swayam ( IIT Kharagpur )",
-      "Figma: Teams, Stakeholders, and Design Reviews - LinkedIn Learning"
+      "Introduction To Industry 4.0 And Industrial Internet Of Things - Swayam ( IIT Kharagpur )"
+    
     ],
     "awards": [],
     "extra":[

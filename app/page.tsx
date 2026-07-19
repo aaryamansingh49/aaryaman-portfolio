@@ -12,6 +12,7 @@ import {
   Database,
   Layout,
   Award,
+  Briefcase,
 } from "lucide-react";
 
 import resumeData from "@/data/resume.json";
@@ -115,6 +116,38 @@ export default function Portfolio() {
             </div>
           </section>
 
+           {/* EXPERIENCE */}
+          <section className="space-y-12">
+            <h3 className="text-3xl font-bold text-white flex items-center justify-center md:justify-start gap-3">
+              <Briefcase className="text-emerald-400" /> Work Experience
+            </h3>
+
+            <div className="grid grid-cols-1 gap-6">
+              {resumeData.experience.map((exp, idx) => (
+                <div
+                  key={idx}
+                  className="p-8 rounded-2xl bg-slate-900 border border-slate-800 text-center md:text-left"
+                >
+                  <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-3">
+                    <div>
+                      <h4 className="text-xl font-bold text-white">{exp.company}</h4>
+                      <p className="text-slate-300 text-sm">
+                        {exp.position} · {exp.location}
+                      </p>
+                    </div>
+                    <p className="text-slate-500 text-sm">{exp.dates}</p>
+                  </div>
+
+                  <ul className="mt-4 space-y-2 text-sm text-slate-400 text-center md:text-left">
+                    {exp.bullets.map((bullet, i) => (
+                      <li key={i}>{bullet}</li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+            </div>
+          </section>
+
           {/* PROJECTS */}
           <section id="projects" className="space-y-12">
             <h3 className="text-3xl font-bold text-white flex items-center justify-center md:justify-start gap-3 text-center md:text-left">
@@ -192,6 +225,8 @@ export default function Portfolio() {
               ))}
             </div>
           </section>
+
+         
 
           {/* EDUCATION & CERTIFICATIONS */}
           <section className="space-y-12">
