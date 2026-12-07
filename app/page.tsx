@@ -81,7 +81,7 @@ export default function Portfolio() {
               </a>
 
               <a
-                href="/resume.pdf"
+                href="/Resume.pdf"
                 target="_blank"
                 className="px-8 py-3 border border-slate-700 text-white rounded-full flex items-center gap-2 justify-center"
               >
@@ -89,7 +89,7 @@ export default function Portfolio() {
               </a>
 
               <a
-                href="/resume.pdf"
+                href="/Resume.pdf"
                 download
                 className="px-8 py-3 border border-slate-700 text-white rounded-full flex items-center gap-2 justify-center"
               >

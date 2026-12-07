@@ -41,24 +41,35 @@
     "achievements": [],
     "projects":[
       {
-  "title": "Inventory Management System",
+  "title": "AI Procurement Agent – Automated RFQ Quotation Processing",
   "stack": [
-    "React.js",
-    "Node.js",
-    "Express.js",
-    "PostgreSQL",
-    "REST API",
-    "JWT Authentication",
-    "Caching with Redis",
-    "Rate Limiting"
+    "AI Agent",
+    "LLM",
+    "Vision OCR",
+    "REST API"
   ],
   "bullets": [
-    "Developed a full-stack Inventory Management System to manage products, categories, stock levels, suppliers, and purchase records through a centralized dashboard.",
-    "Implemented secure user authentication and role-based access using JWT, enabling authorized inventory operations and protected API access.",
-    "Built RESTful APIs and CRUD functionality for inventory, product, and supplier management with efficient PostgreSQL database integration.",
-    "Designed a responsive and user-friendly interface using React.js, allowing users to monitor stock availability, update inventory, and manage records efficiently."
+    "Autonomous Email & Attachment Ingestion: Built an AI agent that monitors vendor replies to RFQ emails and parses multi-format attachments (PDF, DOCX, images via Vision, and plain text), merging attachment data with email body context to create structured Vendor Quotation records automatically with zero manual entry.",
+    "LLM Classification & Item-Level Extraction: Utilized LLMs to classify incoming replies (Quote, Question, or Noise) and extract granular line-item attributes including unit price, quantity, stock availability, GST, lead time, validity, part number, and brand.",
+    "Fuzzy Product Matching & Anti-Hallucination Guardrails: Engineered a matching pipeline that maps vendor-quoted items to RFQ products despite abbreviations or reordered text while leaving ambiguous matches blank; implemented validation rules to strip quoted email threads, backfill missing fields from vendor labels, and prevent product size/model numbers from being misread as quantities.",
+    "Idempotent REST API Integration: Integrated with backend procurement REST APIs to look up RFQs and vendors, generate quotation records, and upload original attachments, while tracking processed message IDs to guarantee idempotency across scheduled or on-demand runs."
   ],
-  "links": ["https://inventory-mangement-asrenterprise.netlify.app/"]
+  "links": []
+},
+      {
+  "title": "Vendor Quotation Portal – Digital RFQ Submission System",
+  "stack": [
+    "React (Vite)",
+    "Node.js",
+    "REST API"
+  ],
+  "bullets": [
+    "Dynamic Pre-Fill & Fallback Sync: Built a vendor-facing quotation portal triggered via RFQ email links that auto-populates RFQ metadata, vendor details, and line items from URL parameters, with an automated backend API fallback that fetches and reconciles missing or malformed items by ID, product name, or index.",
+    "Multi-Currency & Real-Time Tax Engine: Engineered live pricing calculations supporting INR, USD, EUR, GBP, and AED, dynamically applying region-specific tax rules (GST, VAT, or Sales Tax) and updating line-item and grand totals in real time.",
+    "Versioned Tracking & Deadline Enforcement: Designed composite RFQ-vendor identifiers to link submissions accurately to procurement deals and store repeat entries as versioned quotes, backed by dual frontend-backend deadline validation that locks expired RFQs.",
+    "Resilient Multi-File Upload Pipeline: Implemented multipart/form-data uploads for vendor datasheets and attachments with automatic file deduplication and graceful partial-failure warnings."
+  ],
+  "links": []
 },
      
       {
@@ -71,17 +82,6 @@
   "Integrated chatbot support, optimized application performance, and followed a modular architecture to ensure scalability and maintainability."
 ],
         "links":["https://proultimategyms-by-aaryaman.netlify.app/"]
-      },
-
-      
-      {
-        "title": "Workshiit – Student Resource Platform",
-        "stack":["React.js", "CSS", "Node.js", "Express.js", "MongoDB Atlas", "Rest API", "Firebase", "Redis", "EmailJS"],
-        "bullets":[
-          "Built a student resource platform with worksheets, PYQs, and project ideas, featuring",
-           "multiple variants, clean UI, and structured content for better learning."
-        ],
-        "links":["https://workshiit.netlify.app/"]
       }
     ],
 
@@ -109,7 +109,7 @@
       },
       {
         "category": "Technologies / Concepts",
-        "items":["REST API", "JWT Authentication", "Global State Management", "Redis"]
+        "items":["REST API", "JWT Authentication", "Global State Management", "Redis", "LLM Integration", "RAG (Retrieval-Augmented Generation)"]
       }
     ],
     "education":[
