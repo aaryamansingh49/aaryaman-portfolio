@@ -19,6 +19,7 @@ import {
   Heart,
   Languages as LanguagesIcon,
   Send,
+  ArrowUp,
 } from "lucide-react";
 
 import resumeData from "@/data/resume.json";
@@ -567,9 +568,39 @@ export default function Portfolio() {
           </div>
         </motion.section>
 
-        <footer className="pb-10 text-center text-xs text-slate-600">
-          © {new Date().getFullYear()} {basics.name}. Built with Next.js &amp;
-          Tailwind CSS.
+        <footer className="-mt-16 border-t border-slate-800 pt-8 pb-10">
+          <div className="flex flex-col-reverse sm:flex-row items-center justify-between gap-6">
+            <p className="text-sm text-slate-500">
+              © {new Date().getFullYear()} {basics.name}. All rights reserved.
+            </p>
+
+            <div className="flex items-center gap-3">
+              {contactLinks
+                .filter(({ icon }) => icon !== Phone)
+                .map(({ href, icon: Icon, label }) => (
+                  <a
+                    key={href}
+                    href={href}
+                    target={href.startsWith("http") ? "_blank" : undefined}
+                    rel={href.startsWith("http") ? "noopener noreferrer" : undefined}
+                    aria-label={label.includes("@") ? "Email" : label}
+                    title={label.includes("@") ? "Email" : label}
+                    className="flex h-10 w-10 items-center justify-center rounded-full border border-slate-800 text-slate-400 transition hover:border-emerald-400/50 hover:text-emerald-400 hover:-translate-y-0.5"
+                  >
+                    <Icon size={18} />
+                  </a>
+                ))}
+
+              <span className="mx-1 h-6 w-px bg-slate-800" aria-hidden="true" />
+
+              <a
+                href="#top"
+                className="flex items-center gap-1.5 rounded-full px-3 py-2 text-sm text-slate-400 transition hover:text-emerald-400"
+              >
+                <ArrowUp size={16} /> Top
+              </a>
+            </div>
+          </div>
         </footer>
       </main>
     </MotionConfig>
