@@ -571,7 +571,12 @@ export default function Portfolio() {
         <footer className="-mt-16 border-t border-slate-800 pt-8 pb-10">
           <div className="flex flex-col-reverse sm:flex-row items-center justify-between gap-6">
             <p className="text-sm text-slate-500">
-              © {new Date().getFullYear()} {basics.name}. All rights reserved.
+              <span className="text-emerald-400">©</span>{" "}
+              <span className="text-slate-400">{new Date().getFullYear()}</span>{" "}
+              <span className="font-semibold text-transparent bg-clip-text bg-linear-to-r from-blue-400 via-emerald-400 to-teal-300">
+                {basics.name}
+              </span>
+              <span className="text-slate-500">. All rights reserved.</span>
             </p>
 
             <div className="flex items-center gap-3">
