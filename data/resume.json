@@ -1,12 +1,14 @@
 {
     "basics": {
       "name": "Aaryaman Singh",
-      "title": "Full Stack Developer (MERN)",
-      "summary": "Full Stack (MERN) Developer with expertise in building modern web applications using React.js, Node.js, Express.js, MongoDB, and PostgreSQL. Proficient in frontend development, backend architecture, REST API integration, and database management. Strong problem-solving abilities with a focus on performance optimization, scalability, and delivering robust software solutions.",
+      "title": "Full Stack Developer",
+      "summary": "Full Stack Developer building production applications and AI-driven automation. Experienced in integrating LLMs into business workflows, designing secure REST APIs with role-based access control, and optimizing database performance. Ships features end to end, from requirements to release.",
       "location": "Ambala City, Haryana",
       "email": "aaryamansingh49@gmail.com",
-      "phone": "+91 8569867939"
-    
+      "phone": "+91 8569867939",
+      "github": "https://github.com/aaryamansingh49",
+      "linkedin": "https://www.linkedin.com/in/aaryaman-singh7404/"
+
     },
     "experience":[
        {
@@ -15,12 +17,12 @@
   "location": "Mohali",
   "dates": "June 2026 – Present",
   "bullets": [
-    "Developing and maintaining full-stack web applications using React.js, Node.js, Express.js, MongoDB, and REST APIs.",
-    "Building responsive and reusable user interfaces with React.js while ensuring cross-browser compatibility and performance optimization.",
-    "Designing, developing, and integrating RESTful APIs for seamless communication between frontend and backend systems.",
-    "Implementing authentication, CRUD operations, database management, and backend business logic using Node.js and Express.js.",
-    "Optimizing application performance, debugging issues, and improving code quality by following clean coding practices.",
-    "Collaborating with cross-functional teams using Git/GitHub, participating in code reviews, testing, feature development, and bug fixing throughout the software development lifecycle."
+    "Engineered and shipped production-ready features for full-stack applications, contributing to client-facing platforms and internal enterprise tools.",
+    "Built LLM-powered automation for the procurement workflow, including an AI agent for vendor quotation processing and a vendor quotation portal.",
+    "Designed and optimized RESTful APIs with Express.js and MongoDB aggregation pipelines, improving query performance through strategic indexing and optimized schema design.",
+    "Implemented secure authentication and role-based access control (RBAC) using JWT, HTTP-only cookies, and custom middleware to protect sensitive user data.",
+    "Streamlined backend business logic, including third-party API integrations, webhook handlers, and automated email/notification workflows.",
+    "Worked in an Agile/Scrum team through daily stand-ups, peer code reviews, and Git-based branching, resolving critical bugs ahead of production releases."
   ]
 },
      {
@@ -29,12 +31,12 @@
   "location": "New Delhi",
   "dates": "March 2023 – July 2023",
   "bullets": [
-    "Developed responsive and interactive web applications using React.js, JavaScript, HTML, and CSS.",
-    "Created reusable React components and integrated REST APIs for dynamic data rendering and seamless user experience.",
-    "Assisted in backend development by implementing CRUD operations and database integration using Node.js, Express.js, and MongoDB.",
-    "Identified, debugged, and resolved frontend and backend issues to improve application performance and reliability.",
-    "Worked with Git/GitHub for version control and collaborated with team members following Agile development practices.",
-    "Participated in testing, code reviews, and feature implementation while maintaining clean, scalable, and maintainable code."
+    "Contributed to the development of a client e-commerce website using the MERN stack, working across both frontend and backend features.",
+    "Built responsive, reusable React.js components for the storefront, ensuring a consistent experience across desktop and mobile devices.",
+    "Integrated REST APIs into the frontend to render dynamic product data, with loading and error states for a smoother user experience.",
+    "Developed backend CRUD APIs with Node.js, Express.js, and MongoDB for core application features, under the guidance of senior developers.",
+    "Debugged and resolved frontend and backend issues reported during testing, improving application stability before releases.",
+    "Followed Git/GitHub workflows (feature branches, pull requests, code reviews) in an Agile team."
   ]
 }
     ],
@@ -127,8 +129,8 @@
       }
     ],
     "certifications":[
-      "React.js Certification from Infosys Springboard.",
-      "Introduction To Industry 4.0 And Industrial Internet Of Things - Swayam ( IIT Kharagpur )"
+      "React.js Certification – Infosys Springboard",
+      "Introduction to Industry 4.0 and Industrial Internet of Things – Swayam (IIT Kharagpur)"
     
     ],
     "awards": [],

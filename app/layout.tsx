@@ -5,9 +5,25 @@ import AnimatedBackground from '@/components/AnimatedBackground';
 
 const inter = Inter({ subsets: ['latin'] });
 
+const siteTitle = 'Aaryaman Singh | Full Stack Developer';
+const siteDescription =
+  'Portfolio of Aaryaman Singh, a Full Stack Developer building production applications and AI-driven automation with React.js, Node.js and LLMs.';
+
 export const metadata: Metadata = {
-  title: 'Aaryaman Singh | MERN Stack Developer',
-  description: 'Portfolio of Aaryaman Singh, a results-oriented MERN Stack Developer.',
+  // Set NEXT_PUBLIC_SITE_URL to the live URL so link previews use absolute image URLs.
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? 'http://localhost:3000'),
+  title: siteTitle,
+  description: siteDescription,
+  openGraph: {
+    title: siteTitle,
+    description: siteDescription,
+    type: 'website',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: siteTitle,
+    description: siteDescription,
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
