@@ -20,7 +20,7 @@ function buildProfile() {
     name: basics.name,
     title: basics.title,
     summary: basics.summary,
-    location: basics.location,
+    basedIn: basics.location,
     email: basics.email,
     phone: basics.phone,
     github: basics.github,

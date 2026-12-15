@@ -38,6 +38,8 @@ const { basics } = resumeData;
 const THEME_KEY = "chat:theme";
 const GREETED_KEY = "chat:greeted";
 const GREETING_DELAY_MS = 4000;
+/** On phones the robot's bubble hides again so it doesn't cover the page. */
+const SPEAK_MS = 4500;
 
 /** What the robot says while each page section is on screen. */
 const DEFAULT_PROMPT = "Ask my AI";
@@ -211,8 +213,31 @@ function ChatPanel({
   const followRef = useRef(true);
 
   useEffect(() => {
-    inputRef.current?.focus();
+    // On touch screens this would open the keyboard over the chat.
+    if (window.matchMedia("(pointer: fine)").matches) inputRef.current?.focus();
     return () => abortRef.current?.abort();
+  }, []);
+
+  // Phone keyboards cover fixed elements, so lift the panel above them.
+  useEffect(() => {
+    const view = window.visualViewport;
+    if (!view) return;
+    const root = document.documentElement.style;
+    const fit = () => {
+      if (view.scale > 1.01) return; // pinch zoom, not a keyboard
+      const covered = Math.max(0, window.innerHeight - view.height - view.offsetTop);
+      root.setProperty("--keyboard", `${covered}px`);
+      root.setProperty("--visible-height", `${view.height}px`);
+    };
+    fit();
+    view.addEventListener("resize", fit);
+    view.addEventListener("scroll", fit);
+    return () => {
+      view.removeEventListener("resize", fit);
+      view.removeEventListener("scroll", fit);
+      root.removeProperty("--keyboard");
+      root.removeProperty("--visible-height");
+    };
   }, []);
 
   // Follow new text unless the visitor has scrolled up to read.
@@ -346,7 +371,10 @@ function ChatPanel({
       animate={{ opacity: 1, y: 0, scale: 1 }}
       exit={{ opacity: 0, y: 20, scale: 0.97 }}
       transition={{ duration: 0.2, ease: "easeOut" }}
-      className="fixed inset-x-0 bottom-0 z-50 flex h-dvh origin-bottom-right flex-col overflow-hidden bg-(--chat-bg) text-(--chat-text) shadow-2xl shadow-black/50 sm:inset-x-auto sm:right-6 sm:bottom-6 sm:h-[min(680px,calc(100dvh-3rem))] sm:w-[420px] sm:rounded-3xl sm:border sm:border-(--chat-line)"
+      className={`fixed inset-x-3 bottom-[calc(0.75rem+var(--keyboard,0px))] z-50 flex max-h-[calc(var(--visible-height,100dvh)-1.5rem)] origin-bottom-right flex-col overflow-hidden rounded-3xl border border-(--chat-line) bg-(--chat-bg) text-(--chat-text) shadow-2xl shadow-black/50 sm:inset-x-auto sm:right-6 sm:bottom-6 sm:max-h-[calc(100dvh-3rem)] sm:w-[420px] ${
+        // Before the first message the panel is only as tall as its content.
+        messages.length > 0 ? "h-[min(560px,72dvh)] sm:h-[min(680px,calc(100dvh-3rem))]" : ""
+      }`}
     >
       <header className="flex items-center gap-1 px-4 pt-4 pb-3">
         <RobotFace className="mr-2 w-11" />
@@ -382,9 +410,9 @@ function ChatPanel({
         className="flex-1 space-y-5 overflow-y-auto overscroll-contain px-4 py-3 text-[15px] leading-relaxed [scrollbar-width:thin]"
       >
         {messages.length === 0 && (
-          <div className="flex min-h-full flex-col justify-end gap-5">
+          <div className="space-y-5 pt-1">
             <div>
-              <p className="text-2xl leading-snug font-semibold text-balance">
+              <p className="text-xl leading-snug sm:text-2xl font-semibold text-balance">
                 Hi! What would you like to know about {basics.name.split(" ")[0]}?
               </p>
               <p className="mt-2 text-sm text-(--chat-muted)">Ask in any language.</p>
@@ -605,6 +633,7 @@ export default function ChatBot() {
   const [greeting, setGreeting] = useState(false);
   const [firstQuestion, setFirstQuestion] = useState("");
   const [section, setSection] = useState("");
+  const [speaking, setSpeaking] = useState(false);
   // Kept here so the conversation survives closing the panel.
   const [messages, setMessages] = useState<ChatMessage[]>([]);
   const openedRef = useRef(false);
@@ -625,10 +654,20 @@ export default function ChatBot() {
 
   // Track the section in the middle of the screen; "" while at the top.
   useEffect(() => {
+    let last = "";
+    let timer: ReturnType<typeof setTimeout> | undefined;
+    const enter = (id: string) => {
+      if (id === last) return;
+      last = id;
+      setSection(id);
+      setSpeaking(true);
+      clearTimeout(timer);
+      timer = setTimeout(() => setSpeaking(false), SPEAK_MS);
+    };
     const observer = new IntersectionObserver(
       (entries) => {
         const current = entries.find((e) => e.isIntersecting);
-        if (current) setSection(current.target.id);
+        if (current) enter(current.target.id);
       },
       { rootMargin: "-45% 0px -50% 0px" }
     );
@@ -637,10 +676,11 @@ export default function ChatBot() {
       if (el) observer.observe(el);
     }
     const onScroll = () => {
-      if (window.scrollY < 200) setSection("");
+      if (window.scrollY < 200) enter("");
     };
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => {
+      clearTimeout(timer);
       observer.disconnect();
       window.removeEventListener("scroll", onScroll);
     };
@@ -673,7 +713,7 @@ export default function ChatBot() {
               initial={{ opacity: 0, x: 8 }}
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.25 }}
-              className="mb-12 hidden rounded-2xl rounded-br-sm border border-slate-600 bg-slate-900 px-4 py-2 text-sm font-semibold text-white shadow-xl shadow-black/50 transition-colors group-hover:border-emerald-400 sm:block">
+              className={`mb-9 rounded-2xl rounded-br-sm border border-slate-600 bg-slate-900 px-4 py-2 text-sm font-semibold text-white shadow-xl shadow-black/50 transition-colors group-hover:border-emerald-400 sm:mb-12 sm:block ${speaking ? "" : "hidden"}`}>
               {prompt}
             </motion.span>
           )}
