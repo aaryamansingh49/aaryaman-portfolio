@@ -1,6 +1,7 @@
 import type { IconType } from "react-icons";
 import {
   SiJavascript,
+  SiTypescript,
   SiHtml5,
   SiCss,
   SiCplusplus,
@@ -28,6 +29,7 @@ type Entry = { icon: IconType | typeof Cloud; color: string };
 // Matched against the start of the (lower-cased) skill name.
 const ICONS: [string, Entry][] = [
   ["javascript", { icon: SiJavascript, color: "#F7DF1E" }],
+  ["typescript", { icon: SiTypescript, color: "#3178C6" }],
   ["html", { icon: SiHtml5, color: "#E34F26" }],
   ["css", { icon: SiCss, color: "#1572B6" }],
   ["c++", { icon: SiCplusplus, color: "#00599C" }],

@@ -13,7 +13,7 @@
     "experience":[
        {
   "company": "Helios Tech Labs",
-  "position": "Software Developer Intern",
+  "position": "Software Developer",
   "location": "Mohali",
   "dates": "June 2026 – Present",
   "bullets": [
@@ -91,7 +91,7 @@
     "skills":[
       {
         "category": "Languages",
-        "items":["HTML", "CSS", "JavaScript","C++"]
+        "items":["HTML", "CSS", "JavaScript", "TypeScript", "C++"]
       },
       {
         "category": "Frameworks / Libraries",

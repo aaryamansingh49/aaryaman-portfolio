@@ -27,6 +27,7 @@ import ContactForm from "@/components/ContactForm";
 import ContactInfo from "@/components/ContactInfo";
 import Navbar from "@/components/Navbar";
 import BackToTop from "@/components/BackToTop";
+import ChatBot from '@/components/ChatBot';
 import SkillIcon from "@/components/SkillIcon";
 
 const { basics } = resumeData;
@@ -273,6 +274,7 @@ export default function Portfolio() {
     <MotionConfig reducedMotion="user">
       <Navbar />
       <BackToTop />
+      <ChatBot />
 
       <main
         id="top"
@@ -308,7 +310,7 @@ export default function Portfolio() {
 
             <motion.h1
               variants={heroItem}
-              className="text-5xl md:text-7xl font-extrabold text-shimmer"
+              className="text-5xl md:text-7xl font-extrabold text-shimmer pb-2"
             >
               {basics.name}
             </motion.h1>
